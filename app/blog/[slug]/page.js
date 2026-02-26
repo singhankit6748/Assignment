@@ -213,7 +213,10 @@ export default function BlogPostPage({ params }) {
     <div className="flex flex-col">
       {/* Hero Section */}
       <section className="relative py-20 bg-gradient-to-br from-slate-900 to-blue-900 text-white overflow-hidden">
-        <div className="absolute inset-0 bg-[url('${post.image}')] bg-cover bg-center opacity-10" />
+        <div 
+          className="absolute inset-0 bg-cover bg-center opacity-10" 
+          style={{ backgroundImage: `url('${post.image}')` }}
+        />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-slate-900/50" />
         
         <div className="container relative z-10 px-4">
