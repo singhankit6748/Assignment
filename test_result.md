@@ -146,6 +146,9 @@ backend:
       - working: true
         agent: "main"
         comment: "MongoDB connection configured using MONGO_URL from environment. Connection pooling implemented with cached client. Both APIs successfully writing to database."
+      - working: true
+        agent: "testing"
+        comment: "Database connection thoroughly tested and verified. ✅ MongoDB connection using MONGO_URL (mongodb://localhost:27017) working correctly. ✅ Data persistence verified - contacts stored in 'contacts' collection with all fields (name, email, company, phone, message, submittedAt, status). ✅ Newsletter subscriptions stored in 'newsletter' collection with email, subscribedAt, and source fields. ✅ Connection pooling with cached client working properly. ✅ Both GET endpoints for admin access functional. Database operations fully operational."
 
 frontend:
   - task: "Homepage with Hero Section"
